@@ -446,6 +446,16 @@ pnpm install
 pnpm dev                       # http://localhost:5173
 ```
 
+### 8.2.1 Hosted build (GitHub Pages)
+
+The workflow `.github/workflows/pages.yml` runs the engine tests, builds the web application with `VITE_BASE=/<repository>/`,
+and deploys `apps/web/dist` to GitHub Pages. The hosted page runs in browser mode only. It contains no server and no MCP endpoint.
+The page loads the bundled JSON data from its own path. It requests AlphaFold structures from `alphafold.ebi.ac.uk`.
+
+The hosted page cannot use a local station by default. The station allows only the origins `localhost` and `127.0.0.1` (CORS).
+To use a local station, open the interface from `http://localhost:5173` or from the station itself.
+The hosted build was tested under a sub-path with `vite preview`. It was not tested on a Windows or Linux browser.
+
 ### 8.3 Local station
 
 ```bash
@@ -564,6 +574,7 @@ apps/web/                  front end (Vite)
   src/backend/             Backend interface, worker, BrowserBackend, RemoteBackend
   src/{scene,audio,os,viz}/
   public/data/             copy of data/processed
+.github/workflows/pages.yml  build and deploy to GitHub Pages
 server/                    local station (uv project)
   syn3a/{fba,engine,kinetics,mcs,certificate,station,api,mcp_server,cli,data}.py
   scripts/build_data.py
