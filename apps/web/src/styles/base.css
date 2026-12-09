@@ -1,0 +1,37 @@
+:root {
+  --font-ui: "Inter", "SF Pro Text", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+[data-theme="obsidian"] {
+  --bg: #05080b;
+  --glass: rgba(10, 18, 24, 0.62);
+  --glass-strong: rgba(8, 14, 19, 0.88);
+  --border: rgba(120, 220, 255, 0.28);
+  --border-strong: rgba(120, 220, 255, 0.6);
+  --text: #d8f3ff;
+  --text-dim: #7fa6b8;
+  --cyan: #38e1ff;
+  --amber: #ffb547;
+  --emerald: #3dffb0;
+  --danger: #ff5d73;
+  --shadow: 0 0 0 1px rgba(56, 225, 255, 0.08), 0 12px 40px rgba(0, 0, 0, 0.55);
+}
+[data-theme="clinical"] {
+  --bg: #eef2f5;
+  --glass: rgba(255, 255, 255, 0.72);
+  --glass-strong: rgba(255, 255, 255, 0.92);
+  --border: rgba(40, 70, 95, 0.18);
+  --border-strong: rgba(40, 70, 95, 0.45);
+  --text: #1b2a36;
+  --text-dim: #5b7284;
+  --cyan: #0a8fb8;
+  --amber: #c7770a;
+  --emerald: #0b9e6a;
+  --danger: #cc2f45;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.8) inset, 0 10px 30px rgba(40, 70, 95, 0.12);
+}
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; }
+body { font-family: var(--font-ui); background: var(--bg, #fff); color: var(--text, #111); overflow: hidden; }
+.app-root { position: fixed; inset: 0; }
+.boot-error { position: fixed; left: 16px; bottom: 16px; padding: 10px 14px; background: #300; color: #fcc; font: 12px var(--font-mono); z-index: 9999; }

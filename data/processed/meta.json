@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "model": "Minimal_Cell repo (Luthey-Schulten Lab) CME_ODE/model_data/FBA/iMB155.json; Breuer et al. 2019 eLife 8:e36842",
+    "genome": "GenBank CP016816.2 (JCVI-syn3A) via Minimal_Cell CME_ODE/model_data/syn3A.gb",
+    "annotation": "Syn3A_annotation_compilation.xlsx (functional category / classification)",
+    "mrna": "mRNA_counts.csv (mean transcripts per cell)",
+    "proteomics": "proteomics.xlsx; iBAQ-style proxy, mapped by length+description",
+    "alphafold": "nearest M. mycoides UniProt entry by 6-mer similarity (>=0.5); structure fetched at runtime from AlphaFold DB"
+  },
+  "counts": {
+    "gene_features": 496,
+    "cds": 458,
+    "rna_genes": 38,
+    "imb155_genes": 155,
+    "imb155_reactions": 339,
+    "imb155_metabolites": 305,
+    "proteomics_mapped": 290,
+    "alphafold_hints": 398,
+    "genome_bp": 543379
+  },
+  "assumptions": {
+    "total_proteins_per_cell": 130000,
+    "note": "protein copies = iBAQ-style proteomics proxy scaled to estimated total; unmatched proteins get a low floor"
+  },
+  "wt_growth_per_h": 0.3422245763114875
+}

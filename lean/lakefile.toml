@@ -1,0 +1,5 @@
+name = "syn3a"
+defaultTargets = ["Syn3a"]
+
+[[lean_lib]]
+name = "Syn3a"

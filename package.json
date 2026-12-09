@@ -1,0 +1,12 @@
+{
+  "name": "syn3a-os",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "pnpm --filter @syn3a/web dev",
+    "build": "pnpm --filter @syn3a/web build",
+    "test": "pnpm --filter @syn3a/engine test",
+    "data": "cd server && uv run python scripts/build_data.py && cp ../data/processed/*.json ../apps/web/public/data/"
+  },
+  "packageManager": "pnpm@12.18.0"
+}

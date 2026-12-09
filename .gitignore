@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.lake/
+lean/Certs/Cert_*.lean
+.DS_Store
+# third-party source data: fetch with data/fetch_raw.sh (checksums in data/raw.sha256)
+data/raw/

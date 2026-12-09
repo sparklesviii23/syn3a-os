@@ -1,0 +1,39 @@
+{
+ "wt": {
+  "growth": 0.3422245763114875,
+  "status": "optimal",
+  "pfba_total": 264.2308099122158
+ },
+ "glc0": {
+  "growth": 0.0,
+  "status": "infeasible"
+ },
+ "glc3.7": {
+  "growth": 0.20600186853930497,
+  "status": "optimal"
+ },
+ "no_o2": {
+  "growth": 0.2152061055636185,
+  "status": "optimal"
+ },
+ "ko_ne0": {
+  "growth": 0.34222457633192005,
+  "status": "optimal"
+ },
+ "ko_pair": {
+  "growth": 0.3422245763319183,
+  "status": "optimal"
+ },
+ "ko_MMSYN1_0227": {
+  "growth": 0.2152061055636185,
+  "status": "optimal"
+ },
+ "ko_MMSYN1_0228": {
+  "growth": 0.21520610556361874,
+  "status": "optimal"
+ },
+ "ko_MMSYN1_0229": {
+  "growth": 0.21520610556361874,
+  "status": "optimal"
+ }
+}
