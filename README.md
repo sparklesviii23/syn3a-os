@@ -8,7 +8,7 @@ The text in this file follows the rules of Simplified Technical English (ASD-STE
 It is not a certified document. [SPEC.md](SPEC.md) contains the original requirements.
 
 Status: research prototype. Computed values are model predictions. No prediction in this project was compared
-with new laboratory data. Section 10 lists all known limits.
+with new laboratory data. The licence and third-party terms are in Section 12. Section 10 lists all known limits.
 
 ---
 
@@ -93,7 +93,7 @@ Rules of the design:
 | Homolog table | UniProt REST query `taxonomy_id:2102` (*Mycoplasma mycoides*), 1,201 entries | AlphaFold link of the nearest homolog |
 | Protein structures | AlphaFold DB, requested by the browser at run time | Protein inspector |
 
-`data/fetch_raw.sh` downloads the files. The script pins the GitHub files to one commit and checks their SHA-256 sums
+The files are stored in `data/raw`. `data/fetch_raw.sh` downloads them again. The script pins the GitHub files to one commit and checks their SHA-256 sums
 (`data/raw.sha256`). The script was run in an empty directory. All five checksums matched.
 The UniProt table is not pinned. In the same test it was byte-identical to the table used for the bundled data.
 
@@ -555,7 +555,8 @@ Not verified:
 ```
 SPEC.md                    original requirements
 data/
-  fetch_raw.sh, raw.sha256 download and checksums of source data (data/raw is not tracked)
+  raw/                     third-party source files (see THIRD_PARTY.md)
+  fetch_raw.sh, raw.sha256 download script and checksums of the source files
   processed/               bundled JSON data
 packages/engine/           TypeScript engine and its tests (vitest)
   src/{fba,engine,kinetics,gpr,types}.ts
@@ -568,17 +569,22 @@ server/                    local station (uv project)
   scripts/build_data.py
   tests/
 lean/                      Lean 4 project: Syn3a/Farkas.lean, Certs/ (generated certificates are not tracked)
+LICENSE, THIRD_PARTY.md    licence of the code; terms and removal notice for the third-party data
 ```
 
 ---
 
 ## 12. Licence, attribution and references
 
-No licence has been selected for this repository. All rights are reserved until the owner adds a licence file.
+The original source code and documentation are published under the MIT licence ([LICENSE](LICENSE)).
 
-The source repository `Luthey-Schulten-Lab/Minimal_Cell` has no licence file. The raw files from this repository are not part of this repository.
-`data/processed` contains values derived from them. The owner of this repository must confirm the terms of use before redistribution.
-The `iMB155` model is published as supplementary material of Breuer et al. (2019).
+The repository includes third-party data in `data/raw`, and values derived from it in `data/processed`.
+The MIT licence does not cover this data. [THIRD_PARTY.md](THIRD_PARTY.md) lists the origin and the terms of each file.
+The upstream repository `Luthey-Schulten-Lab/Minimal_Cell` has no licence file. For this reason, the terms of the model, annotation,
+transcript and proteomics files are unclear.
+
+If an owner of the data objects to its presence, the repository owner removes the affected files on request.
+To make a request, open an issue in this repository or contact `sparklesviii23` through GitHub.
 
 References:
 
